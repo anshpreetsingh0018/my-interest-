@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Interests</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f4f4f9;
+      color: #333;
+    }
+    header {
+      background: #4a90e2;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    section {
+      max-width: 800px;
+      margin: 20px auto;
+      padding: 20px;
+      background: white;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+    h2 {
+      color: #4a90e2;
+    }
+    ul {
+      line-height: 1.8;
+    }
+    footer {
+      text-align: center;
+      padding: 15px;
+      background: #ddd;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Welcome to My Interests Page</h1>
+    <p>A little bit about me</p>
+  </header>
+
+  <section>
+    <h2>About Me</h2>
+    <p>Hello! My name is [Your Name]. I am currently learning web development and excited to create projects using HTML and CSS.</p>
+  </section>
+
+  <section>
+    <h2>My Interests</h2>
+    <ul>
+      <li><b>Coding:</b> I enjoy solving problems and building websites.</li>
+      <li><b>Music:</b> Listening to music helps me relax and focus.</li>
+      <li><b>Sports:</b> I like playing cricket and football in my free time.</li>
+      <li><b>Reading:</b> I love reading books about technology and self-growth.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>My Goals</h2>
+    <p>My goal is to improve my web development skills and build useful applications that can help people.</p>
+  </section>
+
+  <footer>
+    <p>Created with ❤️ using HTML & CSS</p>
+  </footer>
+</body>
+</html><!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Interests</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f4f4f9;
+      color: #333;
+    }
+    header {
+      background: #4a90e2;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    section {
+      max-width: 800px;
+      margin: 20px auto;
+      padding: 20px;
+      background: white;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+    h2 {
+      color: #4a90e2;
+    }
+    ul {
+      line-height: 1.8;
+    }
+    footer {
+      text-align: center;
+      padding: 15px;
+      background: #ddd;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Welcome to My Interests Page</h1>
+    <p>A little bit about me</p>
+  </header>
+
+  <section>
+    <h2>About Me</h2>
+    <p>Hello! My name is [Your Name]. I am currently learning web development and excited to create projects using HTML and CSS.</p>
+  </section>
+
+  <section>
+    <h2>My Interests</h2>
+    <ul>
+      <li><b>Coding:</b> I enjoy solving problems and building websites.</li>
+      <li><b>Music:</b> Listening to music helps me relax and focus.</li>
+      <li><b>Sports:</b> I like playing cricket and football in my free time.</li>
+      <li><b>Reading:</b> I love reading books about technology and self-growth.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>My Goals</h2>
+    <p>My goal is to improve my web development skills and build useful applications that can help people.</p>
+  </section>
+
+  <footer>
+    <p>Created with ❤️ using HTML & CSS</p>
+  </footer>
+</body>
+</html>
